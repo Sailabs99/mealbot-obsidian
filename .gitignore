@@ -1,0 +1,14 @@
+personal/
+sandbox/
+__pycache__/
+.env
+.venv/
+*.tmp
+.obsidian/
+
+.env.*
+*.log
+*.pyc
+.journal
+.state
+!vault/.state
